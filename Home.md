@@ -1,3 +1,3 @@
 Welcome to the anyswap.exchange wiki!
 
-[Exchange-API]
+[[Exchange-API]]
